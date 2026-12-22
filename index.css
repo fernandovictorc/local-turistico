@@ -13,7 +13,7 @@
 
 body {
   font-family: "Source Sans 3", Arial, sans-serif;
-  background-image: url("assets/bgbeiramar.jpg" );
+  background-image: url("assets/bgbeiramar.jpg");
   background-repeat: no-repeat;
   background-position: center top;
   background-size: cover;
@@ -33,6 +33,14 @@ header {
   padding: 0 0 24px;
   margin-bottom: 24px;
   border-bottom: 2px solid #f59e0b;
+}
+
+.eyebrow {
+  margin-bottom: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ea580c;
 }
 
 header h1 {
@@ -66,7 +74,7 @@ main {
 }
 
 section {
-  margin-bottom: 32px;
+  margin-bottom: 24px;
 }
 
 section h2 {
@@ -76,6 +84,17 @@ section h2 {
   font-size: 18px;
   color: #0c4a6e;
   text-shadow: 1px 1px 2px rgba(12, 74, 110, 0.15);
+}
+
+.intro-secao {
+  margin-bottom: 16px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 28px 0;
+  background-color: #d9d9d9;
 }
 
 article {
@@ -115,6 +134,10 @@ img {
 
 ul {
   padding-left: 20px;
+}
+
+ul li::marker {
+  color: #ea580c;
 }
 
 li {
