@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -10,6 +12,7 @@
 }
 
 body {
+  font-family: "Source Sans 3", Arial, sans-serif;
   background-image: url("assets/bgbeiramar.jpeg");
   background-repeat: no-repeat;
   background-position: center top;
@@ -33,6 +36,7 @@ header {
 }
 
 header h1 {
+  font-family: "Bitter", Georgia, serif;
   margin-bottom: 6px;
   font-size: 2rem;
   color: #0c4a6e;
@@ -53,6 +57,7 @@ nav a {
   background-color: #0284c7;
   color: #ffffff;
   font-size: 15px;
+  font-weight: 600;
 }
 
 main {
@@ -64,6 +69,7 @@ section {
 }
 
 section h2 {
+  font-family: "Bitter", Georgia, serif;
   margin-top: 16px;
   margin-bottom: 12px;
   font-size: 18px;
@@ -77,6 +83,7 @@ article {
 }
 
 article h3 {
+  font-family: "Bitter", Georgia, serif;
   margin-top: 12px;
   margin-bottom: 8px;
   font-size: 17px;
@@ -115,4 +122,5 @@ footer {
   margin: 0 auto 24px;
   text-align: center;
   color: #fef3c7;
+  font-size: 14px;
 }
