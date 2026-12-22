@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+body {
+  background-image: url("assets/bgbeiramar.jpeg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  padding: 32px 16px;
+}
+
+#page {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 24px;
+  padding: 28px;
+  background-color: #bad6fc;
+  border-radius: 20px;
+}
+
+header {
+  padding: 0 0 24px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid rgba(31, 41, 55, 0.15);
+}
+
+header h1 {
+  margin-bottom: 6px;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+header p {
+  margin-bottom: 14px;
+  color: #334155;
+}
+
+nav a {
+  display: inline-block;
+  margin-right: 8px;
+  margin-bottom: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+main {
+  padding: 0;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+section h2 {
+  margin-top: 16px;
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+article {
+  margin-top: 20px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+}
+
+article h3 {
+  margin-top: 12px;
+  margin-bottom: 8px;
+  font-size: 17px;
+  color: #0f172a;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.fontes,
+.fontes-imagem {
+  margin-top: 6px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: #334155;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+footer {
+  margin: 0 auto 24px;
+  text-align: center;
+  color: #f8fafc;
+}
