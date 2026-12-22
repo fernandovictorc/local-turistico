@@ -6,7 +6,7 @@
 
 :root {
   line-height: 1.5;
-  color: #1f2937;
+  color: #334155;
 }
 
 body {
@@ -22,25 +22,25 @@ body {
   max-width: 900px;
   margin: 0 auto 24px;
   padding: 28px;
-  background-color: #bad6fc;
+  background-color: #fdf8f3;
   border-radius: 20px;
 }
 
 header {
   padding: 0 0 24px;
   margin-bottom: 24px;
-  border-bottom: 2px solid rgba(31, 41, 55, 0.15);
+  border-bottom: 2px solid #f59e0b;
 }
 
 header h1 {
   margin-bottom: 6px;
   font-size: 2rem;
-  color: #0f172a;
+  color: #0c4a6e;
 }
 
 header p {
   margin-bottom: 14px;
-  color: #334155;
+  color: #0369a1;
 }
 
 nav a {
@@ -50,7 +50,7 @@ nav a {
   padding: 6px 12px;
   border-radius: 8px;
   text-decoration: none;
-  background-color: #1d4ed8;
+  background-color: #0284c7;
   color: #ffffff;
   font-size: 15px;
 }
@@ -67,7 +67,7 @@ section h2 {
   margin-top: 16px;
   margin-bottom: 12px;
   font-size: 18px;
-  color: #0f172a;
+  color: #0c4a6e;
 }
 
 article {
@@ -80,7 +80,7 @@ article h3 {
   margin-top: 12px;
   margin-bottom: 8px;
   font-size: 17px;
-  color: #0f172a;
+  color: #ea580c;
 }
 
 p {
@@ -100,7 +100,7 @@ img {
   margin-top: 6px;
   margin-bottom: 14px;
   font-size: 14px;
-  color: #334155;
+  color: #64748b;
 }
 
 ul {
@@ -114,5 +114,5 @@ li {
 footer {
   margin: 0 auto 24px;
   text-align: center;
-  color: #f8fafc;
+  color: #fef3c7;
 }
